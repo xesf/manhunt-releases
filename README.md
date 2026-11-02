@@ -56,6 +56,14 @@ Saves go to `ux0:data/manhunt/save/`. A log is written to `ux0:data/manhunt/log.
 Keyboard and mouse, gamepad (DualShock 2 layout) and the Vita's own buttons. The current
 mapping is in the release notes.
 
+## License and source
+
+The code is licensed under the GNU GPL version 3 ([LICENSE](LICENSE)). The video decoder is
+derived from FFmpeg and used under the LGPL 2.1 or later; see [THIRD_PARTY.md](THIRD_PARTY.md) and
+[COPYING.LGPLv2.1](COPYING.LGPLv2.1). Each release has its complete corresponding source as
+`manhunt-<version>-source.tar.gz`, with build instructions in `BUILDING.md`. The Vita LiveArea art
+is fan art by Either-Version-9577.
+
 ## Status
 
 Work in progress: the first levels play with hunters, stealth, melee, executions and guns, but
